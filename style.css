@@ -135,7 +135,7 @@ nav li:first-child {
 }
 
 .crypto-header .current-price,
-.crypto-header .market-cap {
+.crypto-header .market-rank {
   margin-right: 0;
 }
 
@@ -144,7 +144,7 @@ nav li:first-child {
 }
 
 .current-price,
-.market-cap {
+.market-rank {
   margin-right: 24px;
 }
 

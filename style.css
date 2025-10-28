@@ -1,0 +1,128 @@
+/* <------ FONTS ------> */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* <------ COLORS ------> */
+:root {
+  /* 🌑 Base */
+  --bg-color: #121212;
+  --bg-secondary: #1c1c1c;
+  --surface-color: #232323;
+  --bg-blur: rgba(255, 255, 255, 0.4);
+  --border-color: rgba(255, 255, 255, 0.08);
+
+  /* 🎨 Brand Colors */
+  --primary-color: #016fb9; /* Deep ocean blue */
+  --accent-color: #ff9505; /* Vibrant orange */
+  --danger-color: #ec4e20; /* Alert red-orange */
+  --success-color: #16c47f; /* Soft green */
+
+  /* 💬 Text */
+  --text-color: #f5f5f5;
+  --text-muted: #a3a3a3;
+
+  /* 🧭 Shadows & Effects */
+  --shadow-color: rgba(0, 0, 0, 0.4);
+  --hover-glow: 0 0 10px rgba(1, 111, 185, 0.6);
+
+  /* 🧩 UI Highlights */
+  --card-bg: #1b1b1b;
+  --input-bg: #202020;
+  --highlight: #353531;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  padding: 1.5em;
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: 500;
+  gap: 28px;
+}
+
+nav ul li a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+nav li:first-child {
+  margin-right: auto;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+.hamburger-open-icon,
+.hamburger-close-icon {
+  cursor: pointer;
+  fill: var(--text-color);
+}
+
+.hamburger-open-icon {
+  display: none;
+}
+
+.hamburger-menu-div {
+  background-color: var(--bg-blur);
+  backdrop-filter: blur(10px);
+  height: 600px;
+  width: 300px;
+  z-index: 1;
+  position: fixed;
+  top: 0;
+  right: -400px;
+  opacity: 1;
+  transition: 300ms all ease-in-out;
+}
+
+.hamburger-menu-div.active {
+  right: 0;
+}
+
+.hamburger-menu-div ul {
+  list-style-type: none;
+  position: absolute;
+  top: 100px;
+  left: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hamburger-menu-div a {
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+@media (max-width: 640px) {
+  .nav-tabs {
+    display: none;
+  }
+
+  .hamburger-open-icon {
+    display: block;
+  }
+}
+
+@media (max-width: 400px) {
+  .hamburger-menu-div {
+    width: 100%;
+  }
+
+  .hamburger-menu-div ul {
+    left: 60px;
+  }
+}
